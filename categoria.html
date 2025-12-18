@@ -1,0 +1,122 @@
+<section data-name="categorias" class="page">
+
+  <!-- Navbar (flecha atrás, title y menú) -->
+  <nav class="navbar">
+    <div class="navbar-bg"></div>
+    <div class="navbar-inner">
+      <div class="left">
+        <a href="home" class="link back">
+          <i class="material-icons">arrow_back</i>
+        </a>
+      </div>
+      <div class="title">Categorias</div>
+      <div class="right">
+        <a href="#" class="link panel-open" data-panel="left">
+          <i class="material-icons">menu</i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-content" style="background:#f3f3f3;">
+
+    <div class="block" style="margin-top:10px;">
+
+      <!-- Item 1 -->
+      <div class="card cat-card">
+        <div class="card-content card-content-padding cat-row">
+          <img src="img/Burger.png" class="cat-img" alt="Hamburger">
+          <div class="cat-mid">
+            <div class="cat-title">Hamburger</div>
+          </div>
+          <div class="cat-right">
+            <a href="#" class="button button-fill cat-plus">
+              <i class="material-icons">add</i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="card cat-card">
+        <div class="card-content card-content-padding cat-row">
+          <img src="img/PizzaPromo.png" class="cat-img" alt="Pizzas">
+          <div class="cat-mid">
+            <div class="cat-title">Pizzas</div>
+          </div>
+          <div class="cat-right">
+            <a href="#" class="button button-fill cat-plus">
+              <i class="material-icons">add</i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="card cat-card">
+        <div class="card-content card-content-padding cat-row">
+          <img src="img/Donuts.png" class="cat-img" alt="Donuts">
+          <div class="cat-mid">
+            <div class="cat-title">Donuts</div>
+          </div>
+          <div class="cat-right">
+            <a href="#" class="button button-fill cat-plus">
+              <i class="material-icons">add</i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Item 4  -->
+      <div class="card cat-card">
+        <div class="card-content card-content-padding cat-row">
+          <img src="img/Bacon.png" class="cat-img" alt="Big Mac Bacon">
+          <div class="cat-mid">
+            <div class="cat-title">Big Mac Bacon</div>
+            <div class="cat-sub">Hamburger</div>
+            <div class="cat-price">$4.70</div>
+          </div>
+          <div class="cat-right">
+            <a href="#" class="button button-fill cat-plus">
+              <i class="material-icons">add</i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <style>
+      /* iconos negros (navbar + toolbar) */
+      .navbar i.material-icons,
+      .toolbar i.material-icons { color:#000 !important; }
+
+      .cat-card{ border-radius:14px; margin:12px 0; }
+      .cat-row{
+        display:flex;
+        align-items:center;
+        gap:12px;
+      }
+      .cat-img{
+        width:64px;
+        height:64px;
+        border-radius:12px;
+        object-fit:contain;
+        background:#fff;
+      }
+      .cat-mid{ flex:1; }
+      .cat-title{ font-weight:800; font-size:14px; }
+      .cat-sub{ font-size:12px; color:#999; margin-top:2px; }
+      .cat-price{ font-size:12px; color:#111; font-weight:700; margin-top:4px; }
+      .cat-plus{
+        width:32px; height:32px; min-width:32px;
+        border-radius:10px;
+        background:#111;
+        padding:0;
+        display:flex; align-items:center; justify-content:center;
+      }
+      .cat-plus i{ color:#fff !important; font-size:18px; }
+    </style>
+
+  </section>
+</section>

@@ -1,0 +1,167 @@
+.demo-card-header-pic .card-header {
+  height: 40vw;
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+}
+.demo-card-header-pic .card-content-padding .date{
+  color: #8e8e93;
+}
+
+/* -------- GENERAL -------- */
+.page-content {
+  background: #f3f3f3;
+}
+
+.navbar i.material-icons,
+.toolbar i.material-icons {
+  color: #000 !important;
+}
+
+/* -------- SIDEBAR -------- */
+.sidebar-food .page-content {
+  background: #fff;
+}
+
+.profile-block {
+  margin-top: 16px;
+}
+
+.profile-card {
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,.08);
+}
+
+.profile-inner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.profile-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.profile-name {
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.profile-mail {
+  font-size: 12px;
+  color: #9a9a9a;
+}
+
+/* -------- MENU -------- */
+.menu-list ul {
+  background: transparent;
+}
+
+.menu-list .item-content {
+  padding-left: 16px;
+}
+
+.menu-list .item-media i {
+  color: #000;
+  font-size: 22px;
+}
+
+.menu-list .item-title {
+  font-weight: 600;
+}
+
+.menu-list li::after {
+  opacity: .15;
+}
+
+/* -------- FOOD CARDS -------- */
+.food-card {
+  border-radius: 16px;
+}
+
+.food-img {
+  width: 100%;
+  height: 90px;
+  object-fit: contain;
+  display: block;
+  margin: 6px auto 10px;
+}
+
+.food-title {
+  font-weight: 700;
+  font-size: 14px;
+  text-align: center;
+}
+
+.food-sub {
+  font-size: 12px;
+  color: #9a9a9a;
+  text-align: center;
+}
+
+.food-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.food-price {
+  font-weight: 800;
+}
+
+.food-plus {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #111;
+  padding: 0;
+}
+
+/* -------- PROMO -------- */
+.promo-card {
+  border-radius: 16px;
+  background: #f6d19b;
+}
+
+.promo-inner {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.promo-left {
+  flex: 1;
+}
+
+.promo-title {
+  font-size: 26px;
+  font-weight: 900;
+}
+
+.promo-sub {
+  font-size: 18px;
+  font-weight: 900;
+  color: #d43b33;
+}
+
+.promo-btn {
+  margin-top: 12px;
+  border-radius: 999px;
+  background: #e14a3b;
+}
+
+.promo-right {
+  width: 45%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.promo-img {
+  max-width: 180px;
+  width: 100%;
+  object-fit: contain;
+}
